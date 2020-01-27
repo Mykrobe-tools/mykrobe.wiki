@@ -70,7 +70,16 @@ mykrobe variants make-probes -t $PWD/variants.gene.txt -g BX571856.gb $PWD/mykro
 
 ### Probes from presence/absence sequences
 
-If, in addition to mutations, you want to include sequences whose presence implies resistance to a drug, then you will need these sequences in a FASTA file.  There is no need to run `make-probes`. The name of each sequence in the FASTA file needs the format `seq_name?name=seq_name&version=1`, where `seq_name` is the name of the sequence. More than one version can be provided using `version=2`. `version=3` etc. For example, search for `blaZ` in the built-in file `mykrobe-data/panels/staph-amr-probe_set_v0_3_13-160715.fasta.gz`.
+If, in addition to mutations, you want to include sequences whose presence implies resistance to a drug, then you will need these sequences in a FASTA file.  There is no need to run `make-probes`. The name of each sequence in the FASTA file needs the format `seq_name?name=seq_name&version=1`, where `seq_name` is the name of the sequence. More than one version can be provided using `version=2`. `version=3` etc. For example, search for `blaZ` in the built-in file `mykrobe-data/panels/staph-amr-probe_set_v0_3_13-160715.fasta.gz`:
+
+```
+$ zgrep blaZ mykrobe-data/panels/staph-amr-probe_set_v0_3_13-160715.fasta.gz | head -n5
+>blaZ?name=blaZ&version=1
+>blaZ?name=blaZ&version=2
+>blaZ?name=blaZ&version=3
+>blaZ?name=blaZ&version=4
+>blaZ?name=blaZ&version=5
+```
 
 For demonstration purposes, assume we have a fasta file `probes.pres_abs.fa` with the following
 
