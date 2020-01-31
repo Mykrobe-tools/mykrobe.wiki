@@ -3,7 +3,7 @@ There are GUI apps available for Windows and Mac. There are the following option
 * [Bioconda](#bioconda)
 * [Containers](#containers) (docker/singularity)
 * [From source](#from-source) (only recommended for Linux)
-* [Self-contained Mac/Windows command line](#self-contained-mac/windows-command-line).
+* [Self-contained Mac/Windows command line](#self-contained-macwindows-command-line).
 
 All files are available to download from the github [latest release](https://github.com/Mykrobe-tools/mykrobe/releases/latest) page. Mac and Windows apps are also available [here](https://mykrobe.com/#download).
 
