@@ -1,12 +1,24 @@
+# Mykrobe
+
+<http://www.mykrobe.com>
+
+Please note: the documentation is undergoing a rewrite! The following help pages are available:
+
+* [[Installation instructions|Installation]]
+* How to use [[custom variant panels|Custom-Panels]].
+
+The original README is below, but each section of it will gradually be replaced as the documentation is reorganised.
+
+
+***
+
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Mykrobe](#mykrobe)
   - [Installation](#installation)
-    - [From source](#from-source)
-    - [Bioconda](#bioconda)
-    - [Containers](#containers)
   - [Test on example data](#test-on-example-data)
   - [Usage](#usage)
     - [AMR prediction (Mykrobe predictor)](#amr-prediction-mykrobe-predictor)
@@ -37,74 +49,7 @@
 
 ## Installation
 
-### From source
-
-Requirements:
-
--   C++ compiler (to compile mccortex during install)
--   Python > 3.4
--   [mongodb](https://www.mongodb.com/) > 3.0 (optional, not needed to run `mykrobe predict`)
-
-Either git clone:
-```sh
-git clone https://github.com/Mykrobe-tools/mykrobe.git mykrobe
-```
-or download the [latest release](https://github.com/Mykrobe-tools/mykrobe/releases/latest)
-source code archive and extract it.
-
-Then install with:
-```sh
-cd mykrobe
-pip3 install .
-```
-
-If you get installation problems relating to compiling `mccortex`, then it may be helpful
-to debug by trying to compile `mccortex` first. The `mykrobe` install looks for
-the compiled binary file `./mccortex/bin/mccortex31`, and if it finds it then
-it does not try to recompile, and simply copies the file.
-This means you can make this binary before running `pip3`, like this:
-```sh
-git clone --recursive -b geno_kmer_count https://github.com/Mykrobe-tools/mccortex mccortex
-cd mccortex
-make
-```
-and once the `make` runs successfully, `pip3 install .` can be run from the `mykrobe/`
-directory.
-
-### Bioconda
-[![conda badge](https://anaconda.org/bioconda/mykrobe/badges/installer/conda.svg)][bioconda]
-
-Before attempting to install with bioconda, please ensure you have your channels set up
-as specified in the [documentation][bioconda-channels]. If you don't, you may run into
-issues with an older version of `mykrobe` being installed.
-
-To install [this package][bioconda] with `conda` in a dedicated environment:
-
-```sh
-conda install -c bioconda mykrobe
-```
-
-[bioconda]: https://anaconda.org/bioconda/mykrobe
-[bioconda-channels]: https://bioconda.github.io/user/install.html#set-up-channels
-
-### Containers
-
-[biocontainers]: https://biocontainers.pro/#/
-[container]: https://quay.io/repository/biocontainers/mykrobe?tab=tags
-
-[Biocontainers][biocontainers] maintain images for all bioconda recipes. The container
-and all tags for `mykrobe` can be found [here][container]. To use a specific version,
-just select your required version/tag and use the URI as follows.
-
-```sh
-tag="0.7.0--py37h2666aa9_0"
-uri="quay.io/biocontainers/mykrobe:${tag}"
-
-# using Singularity
-singularity exec docker://"$uri" mykrobe --help
-# using docker
-docker pull "$uri"
-```
+Please see the [[Installation instructions|Installation]].
 
 ## Test on example data
 
