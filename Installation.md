@@ -24,7 +24,7 @@ Before attempting to install with bioconda, please ensure you have your channels
 as specified in the [documentation][bioconda-channels]. If you don't, you may run into
 issues with an older version of `mykrobe` being installed.
 
-To install [this package][bioconda] with `conda` in a dedicated environment:
+To install [this package][bioconda] with `conda`:
 
 ```sh
 conda install -c bioconda mykrobe
