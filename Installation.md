@@ -1,4 +1,4 @@
-There are GUI apps available for Windows and Mac. There are the following options if you are using the command line:
+There are [GUI apps](#gui-apps) available for Windows and Mac. There are the following options if you are using the command line:
 
 * [Bioconda](#bioconda)
 * [Containers](#containers) (docker/singularity)
