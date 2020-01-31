@@ -1,5 +1,3 @@
-# Custom Panels
-
 This page describes building a custom panel of variants and presence/absence genes.
 It walks through how to make and use a minimal panel that consists of just two variants and one presence/absence sequence, to use with staph. One variant is an amino acid change, and the other a SNP. The method is the same for tb (except it is unlikely that you would want presence/absence sequences for tb).
 
