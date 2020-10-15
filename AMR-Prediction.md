@@ -1,4 +1,4 @@
-This page describe the use of `mykrobe predict` to make AMR predictions on the species supported by mykrobe - at the time of writing these are 
+This page describes the use of `mykrobe predict` to make AMR predictions on the species supported by mykrobe - at the time of writing these are 
 _Mycobacterium tuberculosis_, _Staphylococcus aureus_, and _Shigella sonnei_. You can see the available panels by running:
 ```
 mykrobe panels describe
