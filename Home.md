@@ -5,6 +5,7 @@
 Please note: the documentation is undergoing a rewrite! The following help pages are available:
 
 * [[Installation instructions|Installation]]
+* How to run [[AMR prediction|AMR-Prediction]] (the most common use of `mykrobe`)
 * How to use [[custom variant panels|Custom-Panels]].
 
 The original README is below, but each section of it will gradually be replaced as the documentation is reorganised.
@@ -94,114 +95,6 @@ like this in the output file `out.json`:
         genotype            genotype a sample using a probe set
 ```
 
-
-### AMR prediction (Mykrobe predictor)
-
-```
-mykrobe predict --help
-usage: mykrobe predict [-h] [-k kmer] [--tmp TMP] [--keep_tmp]
-                       [--skeleton_dir SKELETON_DIR] [-t THREADS] [-m MEMORY]
-                       [--expected_depth EXPECTED_DEPTH] [-1 seq [seq ...]]
-                       [-c ctx] [-f] [--ont] [--guess_sequence_method]
-                       [--ignore_minor_calls]
-                       [--ignore_filtered IGNORE_FILTERED] [--model model]
-                       [--ploidy ploidy] [--filters FILTERS [FILTERS ...]]
-                       [--report_all_calls]
-                       [--expected_error_rate EXPECTED_ERROR_RATE]
-                       [--min_variant_conf MIN_VARIANT_CONF]
-                       [--min_gene_conf MIN_GENE_CONF]
-                       [--min_proportion_expected_depth MIN_PROPORTION_EXPECTED_DEPTH]
-                       [--min_gene_percent_covg_threshold MIN_GENE_PERCENT_COVG_THRESHOLD]
-                       [--output OUTPUT] [-q] [--panel panel]
-                       [--custom_probe_set_path custom_probe_set_path]
-                       [--custom_variant_to_resistance_json custom_variant_to_resistance_json]
-                       [--min_depth min_depth]
-                       [--conf_percent_cutoff conf_percent_cutoff]
-                       [--format {json,csv}]
-                       sample species
-
-positional arguments:
-  sample                sample id
-  species               species
-
-optional arguments:
-  -h, --help            show this help message and exit
-  -k kmer, --kmer kmer  kmer length (default:21)
-  --tmp TMP             tmp directory (default: tmp/)
-  --keep_tmp            Dont remove tmp files
-  --skeleton_dir SKELETON_DIR
-                        directory for skeleton binaries
-  -t THREADS, --threads THREADS
-                        threads
-  -m MEMORY, --memory MEMORY
-                        memory for graph constuction
-  --expected_depth EXPECTED_DEPTH
-                        expected depth
-  -1 seq [seq ...], --seq seq [seq ...]
-                        sequence files (fasta,fastq,bam)
-  -c ctx, --ctx ctx     cortex graph binary
-  -f, --force           force
-  --ont                 Set default for ONT data. Sets expected_error_rate to
-                        0.15 and to haploid
-  --guess_sequence_method
-                        Guess if ONT or Illumia based on error rate. If error
-                        rate is > 10%, ploidy is set to haploid and a
-                        confidence threshold is used
-  --ignore_minor_calls  Ignore minor calls when running resistance prediction
-  --ignore_filtered IGNORE_FILTERED
-                        don't include filtered genotypes
-  --model model         Genotype model used, default kmer_count. Options
-                        kmer_count, median_depth
-  --ploidy ploidy       Use a diploid (includes 0/1 calls) or haploid
-                        genotyping model
-  --filters FILTERS [FILTERS ...]
-                        don't include filtered genotypes
-  --report_all_calls    report all calls
-  --expected_error_rate EXPECTED_ERROR_RATE
-                        Expected sequencing error rate. Set to 0.15 for ONT
-                        genotyping.
-  --min_variant_conf MIN_VARIANT_CONF
-                        minimum genotype confidence for variant genotyping
-  --min_gene_conf MIN_GENE_CONF
-                        minimum genotype confidence for gene genotyping
-  --min_proportion_expected_depth MIN_PROPORTION_EXPECTED_DEPTH
-                        minimum depth required on the sum of both alleles.
-                        Default 0.3 (30%)
-  --min_gene_percent_covg_threshold MIN_GENE_PERCENT_COVG_THRESHOLD
-                        all genes alleles found above this percent coverage
-                        will be reported (default 100 (only best alleles
-                        reported))
-  --output OUTPUT       File path to save output json file as. Default is to
-                        stdout.
-  -q, --quiet           do not output warnings to stderr
-  --panel panel         variant panel (default:201901). custom requires
-                        custom_probe_set_path and
-                        custom_variant_to_resistance_json to be set
-  --custom_probe_set_path custom_probe_set_path
-                        For use with `--panel custom`. File path to fasta file
-                        from `mykrobe make-probes`.
-  --custom_variant_to_resistance_json custom_variant_to_resistance_json
-                        For use with `--panel custom`. File path to JSON with
-                        key,value pairs of variant names and induced drug
-                        resistance.
-  --min_depth min_depth
-                        min_depth
-  --conf_percent_cutoff conf_percent_cutoff
-                        Number between 0 and 100. Determines
-                        --min_variant_conf, by simulating variants and
-                        choosing the cutoff that would keep x% of the
-                        variants. Default is 90 if --ont, otherwise
-                        --min_variant_conf is used as the cutoff
-  --format {json,csv}   Choose output format. Default: csv.
-```
-
-### Examples
-
-```sh
-mykrobe predict tb_sample_id tb -1 tb_sequence.bam/fq --format json --output results.json
-# send output to stdout instead
-mykrobe predict staph_sample_id staph -1 staph_sequence.bam/fq > result.csv
-```
 
 ### Output
 
