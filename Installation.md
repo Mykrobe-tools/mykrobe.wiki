@@ -73,7 +73,7 @@ Then install with:
 cd mykrobe
 pip3 install .
 ```
-and download the latest panel data with:
+and (unless you are installing an older version than v0.9.0) download the latest panel data with:
 ```sh
 mykrobe panels update_metadata
 mykrobe panels update_species all
