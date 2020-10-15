@@ -3,6 +3,11 @@ _Mycobacterium tuberculosis_, _Staphylococcus aureus_, and _Shigella sonnei_. Yo
 ```
 mykrobe panels describe
 ```
+If no panels are installed, then run:
+```
+mykrobe panels update_metadata
+mykrobe panels update_species all
+```
 
 
 When running on _Shigella sonnei_ samples, the output should be post-processed as described at [https://github.com/katholt/sonneityping](https://github.com/katholt/sonneityping).
