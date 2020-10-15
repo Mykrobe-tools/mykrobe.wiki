@@ -67,3 +67,13 @@ mykrobe predict tb sample_name --report_all_calls --seq reads.fastq --format jso
 
 The other options are more advanced, and we do not recommend to use them unless you know what you are doing.
 
+
+
+
+## JSON Output
+
+To be completed
+
+## TSV Output
+
+To be completed
