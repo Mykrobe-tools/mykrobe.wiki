@@ -7,6 +7,7 @@ The following help pages are available:
 * [[Installation instructions|Installation]]
 * Information on [[built-in variant panels|Built-in-Panels]] for `mykrobe predict`
 * How to run [[AMR prediction|AMR-Prediction]] (the most common use of `mykrobe`)
+* An explanation of the [[output from running AMR prediction|AMR-Prediction-Output]]
 
 Advanced topics:
 
@@ -78,8 +79,6 @@ The original README is below, but each section of it will gradually be replaced 
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Mykrobe](#mykrobe)
-  - [Usage](#usage)
-    - [Output](#output)
   - [Citing](#citing)
   - [Genotyping a pre-built probe set](#genotyping-a-pre-built-probe-set)
     - [Examples](#examples-1)
@@ -102,90 +101,6 @@ The original README is below, but each section of it will gradually be replaced 
 
 <http://www.mykrobe.com>
 
-
-## Usage
-
-```
-    mykrobe --help
-    usage: mykrobe [-h] [--version]
-                         {predict,panels,variants,vars,genotype} ...
-
-    optional arguments:
-      -h, --help            show this help message and exit
-      --version             mykrobe version
-
-    [sub-commands]:
-      {predict,panels,variants,vars,genotype}
-        predict             predict the sample's drug susceptibility
-        panels              A description of the AMR panels available within
-                            Mykrobe predict
-        variants (vars)     build variant probes
-        genotype            genotype a sample using a probe set
-```
-
-
-### Output
-
-Output is in CSV by default. For a more detailed output use the JSON format with `--format json`.
-```
-{
-    "sample_id": {
-        "susceptibility": {
-            "Rifampicin": {
-                "predict": "S"
-            },
-            ...
-            "Streptomycin": {
-                "predict": "S"
-            }
-        "phylogenetics": {
-            "lineage": {
-                "Unknown": {
-                    "percent_coverage": -1,
-                    "median_depth": -1
-                }
-            },
-            ...
-            "species": {
-                "Mycobacterium_tuberculosis": {
-                    "percent_coverage": 98.0,
-                    "median_depth": 53
-                }
-            }
-        },
-        "typed_variants": {
-            "rpoB_N438S-AAC761118AGT": {
-                "info": {
-                    "contamination_depths": [],
-                    "coverage": {
-                        "alternate": {
-                            "percent_coverage": 47.62,
-                            "median_depth": 0.0,
-                            "min_depth": 0
-                        },
-                        "reference": {
-                            "percent_coverage": 100.0,
-                            "median_depth": 49.0,
-                            "min_depth": 44.0
-                        }
-                    },
-                    "expected_depths": [
-                        56.0
-                    ]
-                },
-                "_cls": "Call.VariantCall",
-                "genotype": [
-                    0,
-                    0
-                ],
-                "genotype_likelihoods": [
-                    -4.25684443365591,
-                    -99999999.0,
-                    -99999999.0
-                ]
-            },   ...
-        },
-```
 ## Citing
 
 If you use one of the following panels please cite the relevant publications:
