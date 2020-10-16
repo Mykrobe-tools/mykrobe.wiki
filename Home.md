@@ -5,7 +5,11 @@
 Please note: the documentation is undergoing a rewrite! The following help pages are available:
 
 * [[Installation instructions|Installation]]
+* Information on [[built-in variant panels|Built-in-Panels]] for `mykrobe predict`
 * How to run [[AMR prediction|AMR-Prediction]] (the most common use of `mykrobe`)
+
+Advanced topics:
+
 * How to use [[custom variant panels|Custom-Panels]].
 
 The original README is below, but each section of it will gradually be replaced as the documentation is reorganised.
