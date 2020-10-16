@@ -75,10 +75,6 @@ The other options are more advanced, and we do not recommend to use them unless 
 
 
 
-## JSON Output
+## Output
 
-To be completed
-
-## TSV Output
-
-To be completed
+Please see the [[AMR prediction output page |AMR-prediction-output]] for a description of the output.
