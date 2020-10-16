@@ -1,0 +1,102 @@
+This page describes the output of `mykrobe predict`.
+
+## Output options
+
+By default, output is printed to the terminal in comma-separated text format. This can be easily loaded into Excel (or your favourite spreadsheet program). Alternatively, results can be reported in JSON format, which contains more detailed information, is ideal for scripting, but may be harder for a person to read than in a spreadsheet.
+
+The output format is controlled with the option `--format`: use `--format json`, `--format tsv`, or `--format json_and_tsv` to choose the output format. To send output to a file instead of to the terminal, use `--out filename`. See the [[AMR prediction examples|AMR-Prediction#examples-of-basic-usage]] section for complete command line examples.
+
+## TSV file
+
+This has the following columns:
+
+| Column Name            | Description |
+|------------------------|-------------|
+| sample         |  Sample name, as given when running `mykrobe predict`     |
+| drug           |  Name of drug  |
+| susceptibility |  Restistance call: "R"=resistant, "S"=Susceptible, "r"=minority resistance detected  |
+| variants       |  Name of variant that caused resistance call. See note 1 below for details  |
+| genes          |  Name of gene identified that caused resistance call  |
+| mykrobe_version    |  Version of mykrobe  |
+| files          | Name of input reads files   |
+| probe_sets     | Name of probe sets used for AMR/lineage calls   |
+| genotype_model | Name of the genotyping model used to make ref/alt/heterozygous calls  |
+| kmer_size      |  kmer length used in probes  |
+| phylo_group    |  High level taxonomic identification, for example "Mycobacterium_tuberculosis_complex"  |
+| species        |  Species identified in the sample   |
+| lineage        |  Lineage identified in the sample. Mixed samples will have more than one entry |
+| phylo_group_per_covg    |  Percent of `phylo_group` probe that has any coverage  |
+| species_per_covg  |  Percent of `species` probe that has any coverage  |
+| lineage_per_covg  |  Percent of `lineage` probe that has any coverage (see note 2 below)  |
+| phylo_group_depth |  Average depth across `phylo_group` probe  |
+| species_depth     | Average depth across `species` probe   |
+| lineage_depth     | Average depth across `lineage` probe (see note 2 below)  |
+
+Notes:
+
+1. The `variants` column contains entries in the format `<gene>_<amino acid change>-<dna change>:<ref depth>:<alt depth>:<genotype confidence>`. For example, `rpsL_K43R-AAG781686AGG:0:513:3132` means K to R amino acid change at position 43 in the rpsL gene, which is AGG to AAG at position 781686 in the genome, with 0 reads supporting the reference, 513 depth on the alternative allele, and a genotype confidence of 3132.
+2. The `lineage_per_covg` and `lineage_depth` are likely to say "NA", despite a lineage being identified. The reason for this is when the lineage is called using a hierarchical scheme, such as lineage1, lineage1.1 ... etc there is no single probe for which to report information. Genotype calls across the lineage tree are used to determine the final lineage. The details can be found in the JSON output, but are too complex for the TSV output.
+
+
+
+## JSON file
+
+The general format of the JSON is:
+```
+{
+  "sample_name": {
+    "susceptibility": { ... AMR call information ... },
+    "phylogenetics": { ... species/lineage information ...},
+    "kmer": <integer>,
+    "probe_sets": [ ... list of probe files ...],
+    "files": [ ... list of input reads files ... ],
+    "version": { ... version information ...},
+    "genotype_model": "name of genotype model"
+  }
+}
+```
+
+Susceptibility dictionary example:
+```
+"Ofloxacin": {"predict": "S"},
+"Streptomycin": {
+  "predict": "R",
+  "called_by": {
+    "rpsL_K43R-AAG781686AGG": {
+      "variant": null,
+      "genotype": [1, 1],
+      "genotype_likelihoods": [ -3150.49, -99999999, -18.41],
+       "info": {
+         "coverage": {
+           "reference": {
+             "percent_coverage": 0.0,
+             "median_depth": 0,
+             "min_non_zero_depth": 0,
+             "kmer_count": 0,
+             "klen": 21
+           },
+           "alternate": {
+             "percent_coverage": 100.0,
+             "median_depth": 26,
+             "min_non_zero_depth": 24,
+             "kmer_count": 513,
+             "klen": 20
+           }
+         },
+         "expected_depths": [25],
+         "contamination_depths": [],
+         "filter": [],
+         "conf": 3132
+      },
+      "_cls": "Call.VariantCall"
+    }
+  }
+}
+```
+
+In that example, the sample is called as susceptible to ofloxacin and resistant to streptomycin. Details of the variant call that triggered the streptomycin call are provided. The important pieces of information are: the reference allele had zero coverage, but the alternate allele had 100% coverage at a median depth of 26. The genotype call (1/1) was homozygous for the alternate allele (0/1 would indicate a heterozygous call).
+
+
+Lineage dictionary example:
+
+TO DO
