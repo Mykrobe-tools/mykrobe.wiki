@@ -56,6 +56,13 @@ like this in the output file `out.json`:
 ```
 
 
+## Citation
+
+Hunt M, Bradley P, Lapierre SG et al. Antibiotic resistance prediction for Mycobacterium tuberculosis from genome sequence data with Mykrobe [version 1; peer review: 2 approved, 1 approved with reservations]. Wellcome Open Res 2019, 4:191 (https://doi.org/10.12688/wellcomeopenres.15603.1)
+
+Please cite us if you use Mykrobe predictor in a publication.
+
+
 
 ***
 ***
@@ -500,11 +507,7 @@ To do this you must provide a genbank file defining the position of the variants
 ```
 mykrobe variants  make-probes --db_name :db_name -f aa_variants.txt -g ref.gb  ref.fa> gene_variant_probe_set.fa
 ```
-# Citation
 
-> [Bradley, Phelim, et al. "Rapid antibiotic-resistance predictions from genome sequence data for Staphylococcus aureus and Mycobacterium tuberculosis."Nature communications 6 (2015).](http://www.nature.com/ncomms/2015/151221/ncomms10063/full/ncomms10063.html)
-
-Please cite us if you use Mykrobe predictor in a publication
 
 # Tests
 
