@@ -16,13 +16,15 @@ Advanced topics:
 
 ## Quick start
 
-**Install**:
+### Install
 
 * bioconda - `conda install -c bioconda mykrobe`
 * from source - `pip3 install . && mykrobe panels update_metadata && mykrobe panels update_species all`
 * or using singularity or docker (see wiki for details)
 
-**Run** on Mtb, making a JSON file of results:
+### Run AMR prediction
+
+Run on Mtb, making a JSON file of results:
 
 ```
 mykrobe predict my_sample_name tb \
@@ -31,12 +33,29 @@ mykrobe predict my_sample_name tb \
   --seq reads.fq.gz
 ```
 
+### Test on example data
 
-Test reads can be obtained by running:
+You can test that `mykrobe predict` runs as expected by downloading and running
+on a small toy set of reads, as follows.
+
+```sh
+wget -O test_reads.fq.gz https://ndownloader.figshare.com/files/21059229
+mykrobe predict SAMPLE tb --output out.json --format json --seq test_reads.fq.gz
+```
+
+The test reads are simulated, and perfectly match the reference, except for
+the isoniazid resistant associated variant inhA I21T. You should see a section
+like this in the output file `out.json`:
 
 ```
-wget -O reads.fq.gz https://ndownloader.figshare.com/files/21059229
+"Isoniazid": {
+    "predict": "R",
+    "called_by": {
+        "inhA_I21T-ATC1674262ACT": {
+    ... etc
 ```
+
+
 
 ***
 ***
@@ -51,11 +70,7 @@ The original README is below, but each section of it will gradually be replaced 
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Mykrobe](#mykrobe)
-  - [Installation](#installation)
-  - [Test on example data](#test-on-example-data)
   - [Usage](#usage)
-    - [AMR prediction (Mykrobe predictor)](#amr-prediction-mykrobe-predictor)
-    - [Examples](#examples)
     - [Output](#output)
   - [Citing](#citing)
   - [Genotyping a pre-built probe set](#genotyping-a-pre-built-probe-set)
@@ -78,33 +93,6 @@ The original README is below, but each section of it will gradually be replaced 
 # Mykrobe
 
 <http://www.mykrobe.com>
-
-
-## Installation
-
-Please see the [[Installation instructions|Installation]].
-
-## Test on example data
-
-You can test that `mykrobe predict` runs as expected by downloading and running
-on a small toy set of reads, as follows.
-
-```sh
-wget -O test_reads.fq.gz https://ndownloader.figshare.com/files/21059229
-mykrobe predict SAMPLE tb --output out.json --format json --seq test_reads.fq.gz
-```
-
-The test reads are simulated, and perfectly match the reference, except for
-the isoniazid resistant associated variant inhA I21T. You should see a section
-like this in the output file `out.json`:
-
-```
-"Isoniazid": {
-    "predict": "R",
-    "called_by": {
-        "inhA_I21T-ATC1674262ACT": {
-    ... etc
-```
 
 
 ## Usage
