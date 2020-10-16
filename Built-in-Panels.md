@@ -1,6 +1,18 @@
 This page describes the panels included with mykrobe, and the command `mykrobe panels`.
 
-At the time or writing, mykrobe supports AMR calling for _Mycobacterium tuberculosis_, _Staphylococcus aureus_, and _Shigella sonnei_. The panel data are _not_ included in with the code. They must be downloaded after installation. Mykrobe allows for panel data updates without needing to install the code again.
+## tl; dr
+After installing mykrobe, run:
+```
+mykrobe panels update_metadata
+mykrobe panels update_species all
+```
+and you will have the built-in panels installed and can use them with `mykrobe predict`.
+
+Keep reading if you want to know more details...
+
+## Overview
+
+At the time or writing, mykrobe supports AMR calling for _Mycobacterium tuberculosis_, _Staphylococcus aureus_, and _Shigella sonnei_. The panel data are _not_ included in with the source code. They must be downloaded after installation. Mykrobe allows for panel data updates without needing to install the code again.
 
 ## Download/Update the panels
 
