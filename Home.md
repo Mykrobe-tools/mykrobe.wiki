@@ -2,7 +2,7 @@
 
 <http://www.mykrobe.com>
 
-Please note: the documentation is undergoing a rewrite! The following help pages are available:
+The following help pages are available:
 
 * [[Installation instructions|Installation]]
 * Information on [[built-in variant panels|Built-in-Panels]] for `mykrobe predict`
@@ -12,6 +12,7 @@ Advanced topics:
 
 * How to use [[custom variant panels|Custom-Panels]].
 
+Please note: the documentation is undergoing a rewrite! There will be more advanced topics added soon. The original readme is copied at the end of this page, and sections from it are being removed as new pages are added to this wiki.
 
 
 ## Quick start
