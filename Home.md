@@ -12,7 +12,8 @@ The following help pages are available:
 Advanced topics:
 
 * How to use [[custom variant panels|Custom-Panels]]
-* How to do [[custom lineage calling|Custom-Lineage-Calling]].
+* How to do [[custom lineage calling|Custom-Lineage-Calling]]
+* If you made your own panel and have a problem with missed calls: [[use background variants in your panel|Background-variants]].
 
 Please note: the documentation is undergoing a rewrite! There will be more advanced topics added soon. The original readme is copied at the end of this page, and sections from it are being removed as new pages are added to this wiki.
 
