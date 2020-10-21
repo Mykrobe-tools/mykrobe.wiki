@@ -44,6 +44,8 @@ mykrobe variants make-probes \
   -t amino_acid_variants.txt \
   -g NC_012345.gbk \
   $ref_f > probes.fa
+
+mongod --shutdown --dbpath $db
 ```
 
 The final `make-probes` command is described in detail in the [[custom panels help page|Custom-Panels]]. Essentially, use it as described there, but add in the `--db_name foo` option to include background variants.
