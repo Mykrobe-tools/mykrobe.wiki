@@ -1,7 +1,7 @@
 There are [GUI apps](#gui-apps) available for Windows and Mac. There are the following options if you are using the command line:
 
 * [Bioconda](#bioconda)
-* [Containers](#containers) (docker/singularity)
+* [Containers](#containers) (obtain for docker/singularity, or build for singularity)
 * [From source](#from-source) (only recommended for Linux)
 * [Self-contained Mac/Windows command line](#self-contained-macwindows-command-line).
 
@@ -51,6 +51,13 @@ singularity exec docker://"$uri" mykrobe --help
 # using docker
 docker pull "$uri"
 ```
+
+Alternatively, you can build your own Singularity container. The root of the mykrobe repository has the file `Singularity.def`, which can be used to build the latest release and install the latest panels:
+
+```sh
+sudo singularity build mykrobe.img Singularity.def
+```
+
 
 # From source
 
