@@ -43,7 +43,7 @@ and all tags for `mykrobe` can be found [here][container]. To use a specific ver
 just select your required version/tag and use the URI as follows.
 
 ```sh
-tag="0.9.0--py37h13b99d1_1"
+tag="0.9.0--py37h13b99d1_2"
 uri="quay.io/biocontainers/mykrobe:${tag}"
 
 # using Singularity
