@@ -34,8 +34,9 @@ This has the following columns:
 
 Notes:
 
-1. The `variants` column contains entries in the format `<gene>_<amino acid change>-<dna change>:<ref depth>:<alt depth>:<genotype confidence>`. For example, `rpsL_K43R-AAG781686AGG:0:513:3132` means K to R amino acid change at position 43 in the rpsL gene, which is AGG to AAG at position 781686 in the genome, with 0 reads supporting the reference, 513 depth on the alternative allele, and a genotype confidence of 3132.
-2. The `lineage_per_covg` and `lineage_depth` are likely to say "NA", despite a lineage being identified. The reason for this is when the lineage is called using a hierarchical scheme, such as lineage1, lineage1.1 ... etc there is no single probe for which to report information. Genotype calls across the lineage tree are used to determine the final lineage. The details can be found in the JSON output (see examples below), but are too complex for the TSV output.
+1. The `variants` column contains entries usually in the format `<gene>_<amino acid change>-<dna change>:<ref depth>:<alt depth>:<genotype confidence>`. For example, `rpsL_K43R-AAG781686AGG:0:513:3132` means K to R amino acid change at position 43 in the rpsL gene, which is AGG to AAG at position 781686 in the genome, with 0 reads supporting the reference, 513 depth on the alternative allele, and a genotype confidence of 3132.
+2. Variants that are upstream of a gene have a negative position, and are of the form `<gene>_<dna change>:<ref depth>:<alt depth>:<genotype confidence>` (amino acid change is not applicable in this case). For example, `pncA_T-12C` means a `T` to `C` nucleotide change 12bp before the start of gene `pncA`. 
+3. The `lineage_per_covg` and `lineage_depth` are likely to say "NA", despite a lineage being identified. The reason for this is when the lineage is called using a hierarchical scheme, such as lineage1, lineage1.1 ... etc there is no single probe for which to report information. Genotype calls across the lineage tree are used to determine the final lineage. The details can be found in the JSON output (see examples below), but are too complex for the TSV output.
 
 
 
