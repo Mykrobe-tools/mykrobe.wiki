@@ -64,11 +64,13 @@ You can associate the same lineage to more than one variant. Mykrobe will take t
 Run lineage calling on a reads file `reads.fq` with this command:
 
 ```
-mykrobe predict sample_id custom \
+mykrobe predict --sample sample_id \
+  --species custom \
   --seq reads.fq \
   --custom_lineage_json lineage.json \
   --custom_probe_set_path probes.fa \
-  --format json --out out.json
+  --format json \
+  -o out.json
 ```
 
 where `probes.fa` and `lineage.json` are the files made earlier by `make-probes`.
