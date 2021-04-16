@@ -27,10 +27,12 @@ If you use more than one method to make probes, then `cat` each of the resulting
 Suppose you have a file of probes called `probes.fasta` . Mykrobe can be used to genotype all the probes using the following command (replace `sample_name` with your sample name, and `reads.fastq` with your reads file).
 
 ```
-mykrobe predict sample_name custom \
+mykrobe predict --sample sample_name \
+  --species custom \
   --custom_probe_set_path probes.fasta \
   --seq reads.fastq \
-  --format json --out out.json 
+  --format json \
+  -o out.json 
 ```
 
 The results will be written to `out.json`. Note that you need to specify `--format json` in order to get the genotype information, which is too detailed to be shown in the default output.
