@@ -94,6 +94,6 @@ walker-2015	NC_000962.3	AMR panel described in Walker, Timothy M et al. Whole-ge
 We recommend to run `mykrobe predict` using the default panel (in fact for `sonnei` and `staph` there is currently only one panel). For `tb` there is a choice of several panels. To run predict using a different panel, use the `--panel` option, for example to use the older `walker-2015` panel instead of the default panel `202010`, run:
 
 ```
-mykrobe predict sample_name tb --panel walker-2015 --seq reads.fastq
+mykrobe predict --sample sample_name --species tb --panel walker-2015 --seq reads.fastq
 ```
 
