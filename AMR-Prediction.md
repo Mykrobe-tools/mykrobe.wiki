@@ -20,7 +20,7 @@ Please note that the first time you run `mykrobe predict` on each species, new f
 
 Run on a _Mycobacterium tuberculosis_ sample with one FASTQ file as input, writing the results to a tab-delimited file:
 ```
-mykrobe predict --species tb --sample <sample> --seq reads.fq --out out.tsv
+mykrobe predict --species tb --sample <sample> --seq reads.fq --output out.tsv
 ```
 Replace `<sample>` with the name of your sample - whatever is used here will appear in the output.
 Replace `tb` with `staph` or `sonnei` for _Staphylococcus aureus_ or _Shigella sonnei_ samples.
