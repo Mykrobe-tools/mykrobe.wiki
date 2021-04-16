@@ -31,7 +31,8 @@ Advanced topics:
 Run on Mtb, making a JSON file of results:
 
 ```
-mykrobe predict my_sample_name tb \
+mykrobe predict --sample my_sample_name \
+  --species tb \
   --output out.json \
   --format json \
   --seq reads.fq.gz
@@ -44,7 +45,7 @@ on a small toy set of reads, as follows.
 
 ```sh
 wget -O test_reads.fq.gz https://ndownloader.figshare.com/files/21059229
-mykrobe predict SAMPLE tb --output out.json --format json --seq test_reads.fq.gz
+mykrobe predict -s SAMPLE -S tb -o out.json --format json -i test_reads.fq.gz
 ```
 
 The test reads are simulated, and perfectly match the reference, except for
