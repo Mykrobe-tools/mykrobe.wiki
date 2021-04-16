@@ -8,7 +8,8 @@ The aim is to make the two files that mykrobe needs to define a new panel:
 These two files can be used with the following command:
 
 ```
-mykrobe predict species custom \
+mykrobe predict --sample sample_name \
+  --species custom \
   --panel custom \
   --custom_probe_set_path $PWD/probes.fa \
   --custom_variant_to_resistance_json $PWD/var2res.json \
