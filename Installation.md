@@ -10,10 +10,10 @@ All files are available to download from the github [latest release](https://git
 
 # GUI apps
 
-Depending on your operating system, download one of the following files from the github release, where "X.Y.Z" should be replaced with the version of the release:
+Depending on your operating system, download one of the following files from the GitHub [releases], where "X.Y.Z" should be replaced with the version of the release:
 
-* Mac GUI app: Mykrobe-X.Y.Z.dmg
-* Windows GUI app: Mykrobe-Setup-X.Y.Z.exe
+* Mac GUI app: `Mykrobe-X.Y.Z.dmg`
+* Windows GUI app: `Mykrobe-Setup-X.Y.Z.exe`
 
 Then double-click on the downloaded file and follow the instructions to install.
 
@@ -65,7 +65,7 @@ Requirements:
 
 -   C++ compiler (to compile mccortex during install)
 -   Python >= 3.6
--   Python requests modulde (`pip3 install requests`)
+-   Python `requests` modulde (`pip3 install requests`)
 -   [mongodb](https://www.mongodb.com/) > 3.0 (optional, not needed to run `mykrobe predict`)
 
 Either git clone:
@@ -110,3 +110,5 @@ Depending on your operating system, download one of the following files from the
 * Windows self-contained command line: mykrobe.command_line.windows.vX.Y.Z.tar.gz
 
 Extract the archive. Inside is an executable called `mykrobe_atlas`, which is really just command line `mykrobe`. The name is different because these stand-alone packages were made to use with Atlas. Bear this in mind when reading the documentation, because all example commands will use `mykrobe`, not `mykrobe_atlas`.
+
+[releases]: https://github.com/Mykrobe-tools/mykrobe/releases
