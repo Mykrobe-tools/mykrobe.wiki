@@ -83,13 +83,11 @@ Please see the [[AMR prediction output page |AMR-prediction-output]] for a descr
 
 ```
 $ mykrobe predict --help
-usage: mykrobe predict [-h] -s SAMPLE [-k kmer] [--tmp TMP] [--keep_tmp] [--skeleton_dir SKELETON_DIR] [-t THREADS] [-m MEMORY]
-                       [--expected_depth EXPECTED_DEPTH] [-1 seq [seq ...]] [-c ctx] [-f] [--ont] [--guess_sequence_method] [--ignore_minor_calls]
-                       [--ignore_filtered IGNORE_FILTERED] [--model model] [--ploidy ploidy] [--filters FILTERS [FILTERS ...]] [-A] [-e EXPECTED_ERROR_RATE]
-                       [--min_variant_conf MIN_VARIANT_CONF] [--min_gene_conf MIN_GENE_CONF] [--min_proportion_expected_depth MIN_PROPORTION_EXPECTED_DEPTH]
-                       [--min_gene_percent_covg_threshold MIN_GENE_PERCENT_COVG_THRESHOLD] [-o OUTPUT] [--panels_dir DIRNAME] [-q] [-d] -S species
-                       [--panel panel] [--custom_probe_set_path FILENAME] [--custom_variant_to_resistance_json FILENAME] [--custom_lineage_json FILENAME]
-                       [--min_depth min_depth] [--conf_percent_cutoff conf_percent_cutoff] [--format {json,csv,json_and_csv}]
+usage: mykrobe predict [-h] -s SAMPLE [-k kmer] [--tmp TMP] [--keep_tmp] [--skeleton_dir SKELETON_DIR] [-t THREADS] [-m MEMORY] [--expected_depth EXPECTED_DEPTH] [-1 seq [seq ...]]
+                       [-c ctx] [-f] [--ont] [--guess_sequence_method] [--ignore_minor_calls] [--ignore_filtered IGNORE_FILTERED] [--model model] [--ploidy ploidy]
+                       [--filters FILTERS [FILTERS ...]] [-A] [-e EXPECTED_ERROR_RATE] [--min_variant_conf MIN_VARIANT_CONF] [--min_gene_conf MIN_GENE_CONF]
+                       [-D MIN_PROPORTION_EXPECTED_DEPTH] [--min_gene_percent_covg_threshold MIN_GENE_PERCENT_COVG_THRESHOLD] [-o OUTPUT] [--panels_dir DIRNAME] [-q] [-d] -S species
+                       [--panel panel] [-P FILENAME] [-R FILENAME] [-L FILENAME] [--min_depth min_depth] [--conf_percent_cutoff conf_percent_cutoff] [-O {json,csv,json_and_csv}]
 
 optional arguments:
   -h, --help            show this help message and exit
@@ -110,7 +108,7 @@ optional arguments:
                         Sequence files (fasta,fastq,bam)
   -c ctx, --ctx ctx     Cortex graph binary
   -f, --force           Force override any skeleton files
-  --ont                 Set default for ONT data. Sets expected_error_rate to 0.15 and to haploid
+  --ont                 Set defaults for ONT data. Sets `-e 0.08 --ploidy haploid`
   --guess_sequence_method
                         Guess if ONT or Illumia based on error rate. If error rate is > 10%, ploidy is set to haploid and a confidence threshold is used
   --ignore_minor_calls  Ignore minor calls when running resistance prediction
@@ -123,36 +121,33 @@ optional arguments:
   -A, --report_all_calls
                         Report all calls
   -e EXPECTED_ERROR_RATE, --expected_error_rate EXPECTED_ERROR_RATE
-                        Expected sequencing error rate (default: 0.05)
+                        Expected sequencing error rate (default: 0.050)
   --min_variant_conf MIN_VARIANT_CONF
                         Minimum genotype confidence for variant genotyping (default: 150)
   --min_gene_conf MIN_GENE_CONF
                         Minimum genotype confidence for gene genotyping (default: 1)
-  --min_proportion_expected_depth MIN_PROPORTION_EXPECTED_DEPTH
+  -D MIN_PROPORTION_EXPECTED_DEPTH, --min_proportion_expected_depth MIN_PROPORTION_EXPECTED_DEPTH
                         Minimum depth required on the sum of both alleles (default: 0.30)
   --min_gene_percent_covg_threshold MIN_GENE_PERCENT_COVG_THRESHOLD
                         All genes alleles found above this percent coverage will be reported (default: 100 (only best alleles reported))
   -o OUTPUT, --output OUTPUT
-                        File path to save output json file as. Default is to stdout
-  --panels_dir DIRNAME  Name of directory that contains panel data (default: /home/michael/Projects/mykrobe/src/mykrobe/data)
+                        File path to save output file as. Default is to stdout
+  --panels_dir DIRNAME  Name of directory that contains panel data (default: /Users/michaelhall/Projects/mykrobe/src/mykrobe/data)
   -q, --quiet           Only output warnings/errors to stderr
   -d, --debug           Output debugging information to stderr
   -S species, --species species
-                        Species name, or 'custom' to use custom data, in which case --custom_probe_set_path is required. Run `mykrobe panels describe` to see
-                        list of options [REQUIRED]
+                        Species name, or 'custom' to use custom data, in which case --custom_probe_set_path is required. Run `mykrobe panels describe` to see list of options [REQUIRED]
   --panel panel         Name of panel to use. Ignored if species is 'custom'. Run `mykrobe panels describe` to see list of options
-  --custom_probe_set_path FILENAME
+  -P FILENAME, --custom_probe_set_path FILENAME
                         Required if species is 'custom'. Ignored otherwise. File path to fasta file from `mykrobe make-probes`.
-  --custom_variant_to_resistance_json FILENAME
-                        For use with `--panel custom`. Ignored otherwise. File path to JSON with key,value pairs of variant names and induced drug
-                        resistance.
-  --custom_lineage_json FILENAME
+  -R FILENAME, --custom_variant_to_resistance_json FILENAME
+                        For use with `--panel custom`. Ignored otherwise. File path to JSON with key,value pairs of variant names and induced drug resistance.
+  -L FILENAME, --custom_lineage_json FILENAME
                         For use with `--panel custom`. Ignored otherwise. File path to JSON made by --lineage option of make-probes
   --min_depth min_depth
                         Minimum depth (default: 1)
   --conf_percent_cutoff conf_percent_cutoff
-                        Number between 0 and 100. Determines --min_variant_conf, by simulating variants and choosing the cutoff that would keep x% of the
-                        variants. Default is 90 if --ont, otherwise --min_variant_conf is used as the cutoff
-  --format {json,csv,json_and_csv}
+                        Number between 0 and 100. Determines --min_variant_conf, by simulating variants and choosing the cutoff that would keep x% of the variants (default: 100)
+  -O {json,csv,json_and_csv}, --format {json,csv,json_and_csv}
                         Choose output format (default: csv)
 ```
