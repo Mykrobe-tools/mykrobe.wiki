@@ -111,4 +111,10 @@ Depending on your operating system, download one of the following files from the
 
 Extract the archive. Inside is an executable called `mykrobe_atlas`, which is really just command line `mykrobe`. The name is different because these stand-alone packages were made to use with Atlas. Bear this in mind when reading the documentation, because all example commands will use `mykrobe`, not `mykrobe_atlas`.
 
+If you are using a mac, you will likely get the error that `mykrobe_atlas` "can’t be opened because Apple cannot check it for malicious software." You can fix this by running this command on the `mykrobe_atlas/` directory (not just the executable!):
+```
+xattr -d com.apple.quarantine -r mykrobe_atlas
+```
+
+
 [releases]: https://github.com/Mykrobe-tools/mykrobe/releases
