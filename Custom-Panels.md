@@ -40,6 +40,16 @@ We have two types of variant: those specified by gene coordinates, and those spe
 2. Using mutations in genes (amino acid or nucleotide changes)
 3. Providing a sequence that must be present (no point mutations involved).
 
+
+### Important: background variants
+
+Unrelated "background" variants near to resistance variants can cause false-positives.
+This can be mitigated by telling mykrobe about these background variants.
+Please see the [[background variants|Background-variants]] page for a full description.
+As per those instructions, the background variants will be stored in a
+mongo database. Then add the option `--db_name my_name` (replacing `my_name` with
+the name you used) to all `mykrobe variants make-probes` commands below.
+
 ### Probes from reference coordinates
 The reference coordinate-based file has five columns: reference name, position, reference nucleotide, alternate nucleotide, and alphabet (which must be DNA). For example:
 
