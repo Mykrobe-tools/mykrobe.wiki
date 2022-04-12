@@ -8,6 +8,13 @@ If you are missing calls from mykrobe after making your own panel, the most like
 
 Mykrobe works by looking for perfectly matching kmers. Suppose we have a variant of interest `C100T` (a `C` to `T` DNA change at position 100 in the genome). If a sample has a SNP within a kmer of position 100, say `G95T`, then this prevents kmers from matching, resulting in a false negative call from mykrobe. Mykrobe solves this problem by allowing you to supply a catalog of "background variants" that are used when running `make-probes`. Mykrobe will then generate combinations of probes that have (or do not) have the background variants. For example, supplying the G95T variant would result in two probes for `C100T`: one that has a `G` at position 95 and the other a `T` at position 95.
 
+# TB background SNP files
+
+If you are building a panel for TB, then you can skip the part below about making your own
+VCF files. Instead, get VCF files with background variants from here:
+https://figshare.com/articles/dataset/Mykrobe_TB_panel_background_variants/19582597.
+
+
 # Preparing background SNP files
 
 You will need [[mongoDB|https://www.mongodb.com/]] installed, and your background SNPs in one or more VCF files. The idea is that the SNPs are added to a database, which is then used when running `make-probes`.
