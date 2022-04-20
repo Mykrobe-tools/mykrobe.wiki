@@ -4,9 +4,9 @@ This page describes the output of `mykrobe predict`.
 
 By default, output is printed to the terminal in comma-separated text format. This can be easily loaded into Excel (or your favourite spreadsheet program). Alternatively, results can be reported in JSON format, which contains more detailed information, is ideal for scripting, but may be harder for a person to read than in a spreadsheet.
 
-The output format is controlled with the option `--format`: use `--format json`, `--format tsv`, or `--format json_and_tsv` to choose the output format. To send output to a file instead of to the terminal, use `--out filename`. See the [[AMR prediction examples|AMR-Prediction#examples-of-basic-usage]] section for complete command line examples.
+The output format is controlled with the option `--format`: use `--format json`, `--format csv`, or `--format json_and_csv` to choose the output format. To send output to a file instead of to the terminal, use `--out filename`. See the [[AMR prediction examples|AMR-Prediction#examples-of-basic-usage]] section for complete command line examples.
 
-## TSV file
+## CSV file
 
 This has the following columns:
 
@@ -36,7 +36,7 @@ Notes:
 
 1. The `variants` column contains entries usually in the format `<gene>_<amino acid change>-<dna change>:<ref depth>:<alt depth>:<genotype confidence>`. For example, `rpsL_K43R-AAG781686AGG:0:513:3132` means K to R amino acid change at position 43 in the rpsL gene, which is AGG to AAG at position 781686 in the genome, with 0 reads supporting the reference, 513 depth on the alternative allele, and a genotype confidence of 3132.
 2. Variants that are upstream of a gene have a negative position, and are of the form `<gene>_<dna change>:<ref depth>:<alt depth>:<genotype confidence>` (amino acid change is not applicable in this case). For example, `pncA_T-12C` means a `T` to `C` nucleotide change 12bp before the start of gene `pncA`. 
-3. The `lineage_per_covg` and `lineage_depth` are likely to say "NA", despite a lineage being identified. The reason for this is when the lineage is called using a hierarchical scheme, such as lineage1, lineage1.1 ... etc there is no single probe for which to report information. Genotype calls across the lineage tree are used to determine the final lineage. The details can be found in the JSON output (see examples below), but are too complex for the TSV output.
+3. The `lineage_per_covg` and `lineage_depth` are likely to say "NA", despite a lineage being identified. The reason for this is when the lineage is called using a hierarchical scheme, such as lineage1, lineage1.1 ... etc there is no single probe for which to report information. Genotype calls across the lineage tree are used to determine the final lineage. The details can be found in the JSON output (see examples below), but are too complex for the CSV output.
 
 
 
