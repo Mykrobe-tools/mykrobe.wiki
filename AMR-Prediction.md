@@ -18,29 +18,29 @@ Please note that the first time you run `mykrobe predict` on each species, new f
 
 ## Examples of basic usage
 
-Run on a _Mycobacterium tuberculosis_ sample with one FASTQ file as input, writing the results to a tab-delimited file:
+Run on a _Mycobacterium tuberculosis_ sample with one FASTQ file as input, writing the results to a comma-delimited file:
 ```
-mykrobe predict --species tb --sample sample_name --seq reads.fq --output out.tsv
+mykrobe predict --species tb --sample sample_name --seq reads.fq --output out.csv
 ```
 Replace `sample_name` with the name of your sample - whatever is used here will appear in the output.
 Replace `tb` with `staph` or `sonnei` for _Staphylococcus aureus_ or _Shigella sonnei_ samples.
 
 As above, but the input is two gzipped FASTQ files:
 ```
-mykrobe predict -S tb -s sample_name -i reads_1.fq.gz reads_2.fq.gz -o out.tsv
+mykrobe predict -S tb -s sample_name -i reads_1.fq.gz reads_2.fq.gz -o out.csv
 ```
 
 As above, but the input is a BAM file:
 ```
-mykrobe predict -S tb -s sample_name -i reads.bam -o out.tsv
+mykrobe predict -S tb -s sample_name -i reads.bam -o out.csv
 ```
 
-The default output format is TSV, and contains the essential information on the lineage of the sample (Mtb and sonnei only), and the AMR calls. For more detailed output, instead make a JSON file:
+The default output format is CSV, and contains the essential information on the lineage of the sample (Mtb and sonnei only), and the AMR calls. For more detailed output, instead make a JSON file:
 ```
 mykrobe predict -S tb -s sample_name -i reads.fq --format json -o out.json
 ```
 
-Make both a JSON and a TSV file, called `out.json` and `out.tsv`:
+Make both a JSON and a CSV file, called `out.json` and `out.csv`:
 ```
 mykrobe predict -S tb -s sample_name -i reads.fq --format json_and_csv -o out
 ```
@@ -51,14 +51,14 @@ mykrobe predict -S tb -s sample_name -i reads.fq --format json_and_csv -o out
 
 By default, the assumption is that the input reads are Illumina. If instead, you have nanopore data, then use the option `--ont`. Example:
 ```
-mykrobe predict -S tb -s sample_name --ont -i nanopore_reads.fq -o out.tsv
+mykrobe predict -S tb -s sample_name --ont -i nanopore_reads.fq -o out.csv
 ```
 
 ### Minor resistance calls
 
 By default, if a variant call is identified where a significant minority (enough to trigger a heterozygous call) of the reads have the variant, then it triggers a resistance call, reported as a lowercase "r" in the output. An uppercase "R" is used for a normal resistance call where the majority of reads have the variant (homozygous call). Use the option `--ignore_minor_calls` to ignore these minor calls when predicting resistance. Example:
 ```
-mykrobe predict -S tb -s sample_name --ignore_minor_calls -i reads.fq -o out.tsv
+mykrobe predict -S tb -s sample_name --ignore_minor_calls -i reads.fq -o out.csv
 ```
 
 ### Getting all call information
