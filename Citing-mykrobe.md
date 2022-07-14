@@ -1,4 +1,4 @@
-Please cite us if you use Mykrobe predictor in a publication.
+Please cite us if you use Mykrobe in a publication.
 
 The citation to use is:
 
