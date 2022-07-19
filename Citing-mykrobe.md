@@ -8,6 +8,7 @@ An addition to the above citation, if you use one of the following panels please
 
 | Species | Panel | Citation(s) |
 |---------|-------|-------------|
+| `tb`      | `202206` (default) | [4] and [5] |
 | `tb`      | `202010`          | [1] and [2] |
 | `tb`      | `202001`          | [1] and [2] |
 | `tb`      | `walker-2015`     | [2] |
@@ -22,3 +23,8 @@ An addition to the above citation, if you use one of the following panels please
 
 [3] Bradley, P., Gordon, N., Walker, T. et al. Rapid antibiotic-resistance predictions from genome sequence data for Staphylococcus aureus and Mycobacterium tuberculosis. Nat Commun 6, 10063 (2015). https://doi.org/10.1038/ncomms10063
 
+[4] Walker, T. M. et al. The 2021 WHO catalogue of Mycobacterium tuberculosis complex mutations associated with drug resistance: a genotypic analysis. Lancet Microbe (2022) doi:10.1016/s2666-5247(21)00301-3.
+
+[5] Hall, M. B. & Coin, L. J. M. Assessment of the 2021 WHO Mycobacterium tuberculosis drug resistance mutation catalogue on an independent dataset. Lancet Microbe (2022) doi:10.1016/s2666-5247(22)00151-3.
+  
+  
