@@ -11,6 +11,7 @@ mykrobe panels update_species all
 
 
 When running on _Shigella sonnei_ samples, the output should be post-processed as described at [https://github.com/katholt/sonneityping](https://github.com/katholt/sonneityping).
+Details of the _S. sonnei_ genotyping scheme are available in the paper [Hawkey et al, 2021, Nature Communications](https://www.nature.com/articles/s41467-021-22700-4).
 
 ## Data files
 
