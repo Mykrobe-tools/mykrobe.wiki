@@ -1,5 +1,8 @@
 This page describes the panels included with mykrobe, and the command `mykrobe panels`.
 
+For the origin of each built in panel, and links to the publications,
+please see the [[citing mykrobe|Citing-mykrobe]] page.
+
 ## tl; dr
 After installing mykrobe, run:
 ```
