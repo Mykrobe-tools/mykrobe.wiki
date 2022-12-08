@@ -8,13 +8,15 @@ An addition to the above citation, if you use one of the following panels please
 
 | Species | Panel | Citation(s) |
 |---------|-------|-------------|
-| `tb`      | `202206` (default) | [4] and [5] |
-| `tb`      | `202010`          | [1] and [2] |
-| `tb`      | `202001`          | [1] and [2] |
+| `tb`      | `202206` (default) | [4],[5] |
+| `tb`      | `202010`          | [1],[2] |
+| `tb`      | `202001`          | [1],[2] |
 | `tb`      | `walker-2015`     | [2] |
 | `tb`      | `bradley-2015`    | [3] |
 | `staph`   | `20170217`        | [3] |
 | `sonnei`  | `20201012`        | [6] |
+| `typhi`   | `20221207`        | [7],[8],[9] |
+| `typhi`   | `20210323`        | [7],[8] |
 
 
 [1] The CRyPTIC Consortium and the 100,000 Genomes Project. Prediction of Susceptibility to First-Line Tuberculosis Drugs by DNA Sequencing. N Engl J Med 2018; 379:1403-1415. https://www.nejm.org/doi/full/10.1056/NEJMoa1800474.
@@ -28,5 +30,9 @@ An addition to the above citation, if you use one of the following panels please
 [5] Hall, M. B. & Coin, L. J. M. Assessment of the 2021 WHO Mycobacterium tuberculosis drug resistance mutation catalogue on an independent dataset. Lancet Microbe (2022) doi:10.1016/s2666-5247(22)00151-3.
 
 [6] Hawkey, J., Paranagama, K., Baker, K.S. et al. Global population structure and genotyping framework for genomic surveillance of the major dysentery pathogen, Shigella sonnei. Nat Commun 12, 2684 (2021). https://doi.org/10.1038/s41467-021-22700-4.
-  
-  
+
+[7] Wong, V., Baker, S., Connor, T. et al. An extended genotyping framework for Salmonella enterica serovar Typhi, the cause of human typhoid. Nat Commun 7, 12827 (2016). https://doi.org/10.1038/ncomms12827
+
+[8] Zoe A Dyson, Kathryn E Holt, Five Years of GenoTyphi: Updates to the Global Salmonella Typhi Genotyping Framework, The Journal of Infectious Diseases, Volume 224, Issue Supplement_7, 15 December 2021, Pages S775–S780, https://doi.org/10.1093/infdis/jiab414
+
+[9] Sikorski et al. Persistence of Rare Salmonella Typhi Genotypes Susceptible to First-Line Antibiotics in the Remote Islands of Samoa. mBio, Volume 13, Number 5, 26 October 2022. https://doi.org/10.1128/mbio.01920-22
