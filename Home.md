@@ -8,6 +8,7 @@ The following help pages are available:
 * Information on [[built-in variant panels|Built-in-Panels]] for `mykrobe predict`
 * How to run [[AMR prediction|AMR-Prediction]] (the most common use of `mykrobe`)
 * An explanation of the [[output from running AMR prediction|AMR-Prediction-Output]]
+* Some notes on Mycobacteria genus/species names [[Mycobacteria taxonomy and names]]
 * How to [[cite mykrobe|Citing-mykrobe]] (both the tool itself and publications for the panels)
 
 Advanced topics:
