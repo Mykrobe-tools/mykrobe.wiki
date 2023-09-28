@@ -8,7 +8,8 @@ An addition to the above citation, if you use one of the following panels please
 
 | Species | Panel | Citation(s) |
 |---------|-------|-------------|
-| `tb`      | `202206` (default) | [4],[5] |
+| `tb`      | `202309` (default) | [4],[5],[10] |
+| `tb`      | `202206`.         | [4],[5] |
 | `tb`      | `202010`          | [1],[2] |
 | `tb`      | `202001`          | [1],[2] |
 | `tb`      | `walker-2015`     | [2] |
@@ -36,3 +37,5 @@ An addition to the above citation, if you use one of the following panels please
 [8] Zoe A Dyson, Kathryn E Holt, Five Years of GenoTyphi: Updates to the Global Salmonella Typhi Genotyping Framework, The Journal of Infectious Diseases, Volume 224, Issue Supplement_7, 15 December 2021, Pages S775–S780, https://doi.org/10.1093/infdis/jiab414
 
 [9] Sikorski et al. Persistence of Rare Salmonella Typhi Genotypes Susceptible to First-Line Antibiotics in the Remote Islands of Samoa. mBio, Volume 13, Number 5, 26 October 2022. https://doi.org/10.1128/mbio.01920-22
+
+[10] Donovan H Parks, Maria Chuvochina, Christian Rinke, Aaron J Mussig, Pierre-Alain Chaumeil, Philip Hugenholtz, GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy, Nucleic Acids Research, Volume 50, Issue D1, 7 January 2022, Pages D785–D794, https://doi.org/10.1093/nar/gkab776
