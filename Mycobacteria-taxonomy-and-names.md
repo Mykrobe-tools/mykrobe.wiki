@@ -33,8 +33,9 @@ _Mycolicibacter sinensis_ and _Mycobacterium novum_.
 
 ## Old mykrobe panels
 
-Mykrobe panels pre-2018 (walker-2015, bradley-2015, 202001,
-202010, 202206) all used the "old" names and taxonomy.
+Mykrobe panels pre-2023 (walker-2015, bradley-2015, 202001,
+202010, 202206) all used the "old" names and taxonomy. Their
+species probes were made before 2018.
 
 ## New mykrobe panels
 
