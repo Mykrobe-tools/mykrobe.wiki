@@ -40,7 +40,7 @@ species probes were made before 2018.
 ## New mykrobe panels
 
 In September 2023, the mykrobe species probes were updated.
-The updated is panel 202309. It uses GTDB as the primary
+The updated panels is called 202309. It uses GTDB as the primary
 source of metadata, genomes, genus/species names and taxonomy.
 The default names reported by mykrobe are those used by
 GTDB (and are essentially the "old" names).
