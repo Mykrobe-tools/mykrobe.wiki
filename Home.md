@@ -54,6 +54,9 @@ mykrobe predict --sample my_sample_name \
   --seq reads.fq.gz
 ```
 
+For other species, change `tb` in the option `--species tb` to one of: `paratyphiB`, `sonnei`, `staph`, `typhi`.
+
+
 ### Test on example data
 
 You can test that `mykrobe predict` runs as expected by downloading and running
