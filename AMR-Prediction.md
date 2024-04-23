@@ -1,5 +1,5 @@
 This page describes the use of `mykrobe predict` to make AMR predictions on the species supported by mykrobe - at the time of writing these are 
-_Mycobacterium tuberculosis_, _Staphylococcus aureus_, and _Shigella sonnei_. You can see the available panels by running:
+_Mycobacterium tuberculosis_, _Staphylococcus aureus_, _Shigella sonnei_, _Salmonella enterica_ serotype Paratyphi B, and _Salmonella_ Typhi. You can see the available panels by running:
 ```
 mykrobe panels describe
 ```
