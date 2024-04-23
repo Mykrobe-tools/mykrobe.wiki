@@ -23,9 +23,24 @@ Advanced topics:
 
 ### Install
 
+Install mykrobe:
 * bioconda - `conda install -c bioconda mykrobe`
-* from source - `pip3 install . && mykrobe panels update_metadata && mykrobe panels update_species all`
+* from source - `pip3 install .`
 * or using singularity or docker (see wiki for details)
+
+Since microbe code versions and panel data are independent,
+make sure the panels are installed/up to date:
+```
+mykrobe panels update_metadata
+mykrobe panels update_species all
+```
+
+By default, the panel data is installed in the same place as mykrobe.
+If you do not have write access, then add the option `--panels_dir Panels`,
+changing `Panels` to the name of a directory that will be created and
+used to store all panel data. If you do this, then you will also
+need this option when running `mykrobe predict`.
+
 
 ### Run AMR prediction
 
