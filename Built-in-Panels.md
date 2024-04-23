@@ -15,7 +15,7 @@ Keep reading if you want to know more details...
 
 ## Overview
 
-At the time or writing, mykrobe supports AMR calling for _Mycobacterium tuberculosis_, _Staphylococcus aureus_, and _Shigella sonnei_. The panel data are _not_ included in with the source code. They must be downloaded after installation. Mykrobe allows for panel data updates without needing to install the code again.
+At the time or writing, mykrobe supports AMR calling for _Mycobacterium tuberculosis_, _Staphylococcus aureus_, _Shigella sonnei_, _Salmonella enterica_ serotype Paratyphi B, and _Salmonella_ Typhi. The panel data are _not_ included in with the source code. They must be downloaded after installation. Mykrobe allows for panel data updates without needing to install the code again.
 
 ## Download/Update the panels
 
@@ -54,9 +54,11 @@ Gathering data from /your/install/directory/mykrobe/data
 Species summary:
 
 Species	Update_available	Installed_version	Installed_url	Latest_version	Latest_url
+paratyphiB	yes	None	NA	20230627	https://figshare.com/ndownloader/files/43870968
 sonnei	yes	None	NA	20201012	https://ndownloader.figshare.com/files/25038821
 staph	yes	None	NA	20201001	https://ndownloader.figshare.com/files/24914930
 tb	yes	None	NA	20201014	https://ndownloader.figshare.com/files/25103438
+typhi	yes	None	NA	20221208	https://ndownloader.figshare.com/files/38478086
 
 No panels are installed
 ```
@@ -69,27 +71,18 @@ Gathering data from /your/install/directory/mykrobe/data
 Species summary:
 
 Species	Update_available	Installed_version	Installed_url	Latest_version	Latest_url
-sonnei	no	20201012	https://ndownloader.figshare.com/files/25038821	20201012	https://ndownloader.figshare.com/files/25038821
+paratyphiB	no	20230627	https://figshare.com/ndownloader/files/43870968	20230627	https://figshare.com/ndownloader/files/43870968
+sonnei	no	20210201	https://ndownloader.figshare.com/files/26274424	20210201	https://ndownloader.figshare.com/files/26274424
 staph	no	20201001	https://ndownloader.figshare.com/files/24914930	20201001	https://ndownloader.figshare.com/files/24914930
-tb	no	20201014	https://ndownloader.figshare.com/files/25103438	20201014	https://ndownloader.figshare.com/files/25103438
+tb	no	20230928	https://figshare.com/ndownloader/files/42494211	20230928	https://figshare.com/ndownloader/files/42494211
+typhi	no	20221208	https://ndownloader.figshare.com/files/38478086	20221208	https://ndownloader.figshare.com/files/38478086
 
-sonnei default panel: 20201012
-sonnei panels:
+paratyphiB default panel: 20230627
+paratyphiB panels:
 Panel	Reference	Description
-20201012	NC_016822.1	Genotyping panel for Shigella sonnei based on scheme defined in Hawkey 2020, and panel for variants in the quinolone resistance determining regions in gyrA and parC
+20230627	CIP54_115	Genotyping scheme for Salmonella enterica serovar Paratphi B PG1
 
-staph default panel: 20170217
-staph panels:
-Panel	Reference	Description
-20170217	BX571856.1	AMR panel described in Bradley, P et al. Rapid antibiotic-resistance predictions from genome sequence data for Staphylococcus aureus and Mycobacterium tuberculosis. Nat. Commun. 6:10063 doi: 10.1038/ncomms10063 (2015)
-
-tb default panel: 202010
-tb panels:
-Panel	Reference	Description
-201901	NC_000962.3	AMR panel based on first line drugs from NEJM-2018 variants (DOI 10.1056/NEJMoa1800474), and second line drugs from Walker 2015 panel
-202010	NC_000962.3	AMR panel based on first line drugs from NEJM-2018 variants (DOI 10.1056/NEJMoa1800474), second line drugs from Walker 2015 panel, and lineage scheme from Chiner-Oms 2020
-bradley-2015	NC_000962.3	AMR panel described in Bradley, P et al. Rapid antibiotic-resistance predictions from genome sequence data for Staphylococcus aureus and Mycobacterium tuberculosis. Nat. Commun. 6:10063 doi: 10.1038/ncomms10063 (2015)
-walker-2015	NC_000962.3	AMR panel described in Walker, Timothy M et al. Whole-genome sequencing for prediction of Mycobacterium tuberculosis drug susceptibility and resistance: a retrospective cohort study. The Lancet Infectious Diseases , Volume 15 , Issue 10 , 1193 - 1202
+... and then descriptions of the other species ...
 ```
 
 ## Panel choice and running mykrobe predict
