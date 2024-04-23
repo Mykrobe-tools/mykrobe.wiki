@@ -18,7 +18,7 @@ An addition to the above citation, if you use one of the following panels please
 | `sonnei`  | `20201012`        | [6] |
 | `typhi`   | `20221207`        | [7],[8],[9] |
 | `typhi`   | `20210323`        | [7],[8] |
-
+| `paratyphiB` | `20230627`     | TBC |
 
 [1] The CRyPTIC Consortium and the 100,000 Genomes Project. Prediction of Susceptibility to First-Line Tuberculosis Drugs by DNA Sequencing. N Engl J Med 2018; 379:1403-1415. https://www.nejm.org/doi/full/10.1056/NEJMoa1800474.
 
