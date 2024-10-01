@@ -16,6 +16,7 @@ An addition to the above citation, if you use one of the following panels please
 | `tb`      | `bradley-2015`    | [3] |
 | `staph`   | `20170217`        | [3] |
 | `sonnei`  | `20201012`        | [6] |
+| `typhi`   | `20240407`        | [11] |
 | `typhi`   | `20221207`        | [7],[8],[9] |
 | `typhi`   | `20210323`        | [7],[8] |
 | `paratyphiB` | `20230627`     | TBC |
@@ -39,3 +40,5 @@ An addition to the above citation, if you use one of the following panels please
 [9] Sikorski et al. Persistence of Rare Salmonella Typhi Genotypes Susceptible to First-Line Antibiotics in the Remote Islands of Samoa. mBio, Volume 13, Number 5, 26 October 2022. https://doi.org/10.1128/mbio.01920-22
 
 [10] Donovan H Parks, Maria Chuvochina, Christian Rinke, Aaron J Mussig, Pierre-Alain Chaumeil, Philip Hugenholtz, GTDB: an ongoing census of bacterial and archaeal diversity through a phylogenetically consistent, rank normalized and complete genome-based taxonomy, Nucleic Acids Research, Volume 50, Issue D1, 7 January 2022, Pages D785–D794, https://doi.org/10.1093/nar/gkab776
+
+[11] Danielle J. Ingle et al. Typhi Mykrobe: fast and accurate lineage identification and antimicrobial resistance genotyping directly from sequence reads for the typhoid fever agent Salmonella Typhi. bioRxiv 2024.09.30.613582; doi: https://doi.org/10.1101/2024.09.30.613582
